@@ -1,0 +1,9 @@
+# Sysruna/folkdex
+> Local-first personal identity, Korean Civil Act kinship graph, KASI lunar calendar (1900-2050), and least-privilege CRM MCP 2026-07-28 engine.
+
+## Endpoints & MCP Tools
+- `GET /health` | `GET /ready` | `GET /.well-known/sysruna-service.json` | `POST /mcp`
+- `folkdex_get_self_card` — Self profile filtered by sensitivity & grant
+- `folkdex_resolve_kinship` — Korean Civil Act Arts. 767-777 5-state FSM + 0-1 BFS (distinguishing 사돈 from statutory affinity)
+- `folkdex_upcoming_anniversaries` — 321B KASI 1900-2050 lunar/solar window resolver
+- `folkdex_search_contacts`, `folkdex_log_interaction`, `folkdex_upsert_person`, `folkdex_import_vcard`, `folkdex_erase_person`

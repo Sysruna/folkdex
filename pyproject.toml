@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sysruna-folkdex"
+version = "0.1.0"
+description = "Local-first personal identity, Korean statutory kinship graph, KASI lunar calendar, and least-privilege CRM MCP 2026-07-28 engine."
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+sqlcipher = ["sqlcipher3>=0.5.0"]
+
+[project.scripts]
+folkdex = "folkdex.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["folkdex*"]
